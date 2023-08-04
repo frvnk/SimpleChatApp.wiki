@@ -14,7 +14,7 @@ This can make it difficult to collaborate on projects, ask questions and get hel
 Banja will provide a platform for students to connect with each other and teachers/lecturers, regardless of their lecturers.
 
 ## Inscope 
-
+* user management -user can create an account 
 * Messaging- users will be able to send and receive messages. 
 * Groups- users will be able to create and join groups.
 * File sharing- users will share with each other.
